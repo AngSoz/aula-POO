@@ -15,3 +15,6 @@ class DarthVader:
 		self.cor = cor
 		self.caracteristica = caracteristica
 		self.lar = lar
+  
+personagem1 = Goku("preto", "força", "Terra")
+personagem2 = DarthVader("preto", "poder", "Estrela da Morte")
